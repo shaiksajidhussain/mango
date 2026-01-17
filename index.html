@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pure Mango | Premium Scrollytelling Experience</title>
+    <meta name="description"
+        content="A cinematic scrollytelling journey through the creation of the world's finest mango juice. Minimalist design meets high-end liquid physics.">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <div id="loader">
+        <div class="loader-content">
+            <span class="loader-pct">0%</span>
+            <div class="loader-bar">
+                <div class="loader-progress"></div>
+            </div>
+        </div>
+    </div>
+
+    <main id="smooth-wrapper">
+        <div id="smooth-content">
+            <!-- SECTION 1: HERO -->
+            <section id="hero" class="pinned-section">
+                <div class="canvas-container">
+                    <canvas id="juice-canvas"></canvas>
+                </div>
+                <div class="scroll-prompter">
+                    <p>Scroll to Pour</p>
+                    <div class="mouse"></div>
+                </div>
+                <div class="content-overlay">
+                    <div class="step" data-step="0">
+                        <h1>Purity in Silence.</h1>
+                    </div>
+                    <div class="step" data-step="1">
+                        <h2>The Harvest Begins.</h2>
+                    </div>
+                    <div class="step" data-step="2">
+                        <h2>Liquid Gold.</h2>
+                    </div>
+                    <div class="step" data-step="3">
+                        <h2>The Final Pour.</h2>
+                    </div>
+                </div>
+                <div class="hero-trigger"></div>
+            </section>
+
+            <!-- SECTION 2: INGREDIENT ORIGIN -->
+            <section id="origin" class="full-screen">
+                <div class="parallax-mangoes">
+                    <img src="assets/mangoes.png" alt="Floating Mangoes" class="p-img p-1">
+                    <img src="assets/mangoes.png" alt="Floating Mangoes" class="p-img p-2">
+                </div>
+                <div class="section-content">
+                    <h2 class="reveal-text">Only Hand-Picked Mangoes</h2>
+                    <p class="sub-text">Trust through transparency.</p>
+                </div>
+            </section>
+
+            <!-- SECTION 3: CRAFT PROCESS -->
+            <section id="process" class="pinned-section horizontal-trigger">
+                <div class="horizontal-wrapper">
+                    <div class="panel">
+                        <div class="panel-image">
+                            <img src="assets/harvest.png" alt="Harvesting Mangoes">
+                        </div>
+                        <div class="panel-inner">
+                            <h3>Harvest</h3>
+                            <p>Hand-picked at peak ripeness from sun-drenched groves.</p>
+                        </div>
+                    </div>
+                    <div class="panel">
+                        <div class="panel-image">
+                            <img src="assets/press.png" alt="Cold Pressing">
+                        </div>
+                        <div class="panel-inner">
+                            <h3>Press</h3>
+                            <p>Cold-pressed immediately to preserve every enzyme and nutrient.</p>
+                        </div>
+                    </div>
+                    <div class="panel">
+                        <div class="panel-image">
+                            <img src="assets/filter.png" alt="Triple Filtering">
+                        </div>
+                        <div class="panel-inner">
+                            <h3>Filter</h3>
+                            <p>Triple-filtered through silk mesh for a texture like liquid gold.</p>
+                        </div>
+                    </div>
+                    <div class="panel">
+                        <div class="panel-image">
+                            <img src="assets/bottle.png" alt="Sealing the Bottle">
+                        </div>
+                        <div class="panel-inner">
+                            <h3>Bottle</h3>
+                            <p>Sealed in UV-protected glass to capture freshness in silence.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="horizontal-indicator">
+                    <span class="ind-text">Slow. Cold. Controlled.</span>
+                </div>
+            </section>
+
+            <!-- SECTION 4: KEY ADVANTAGES -->
+            <section id="advantages" class="full-screen">
+                <div class="advantages-bg">
+                    <img src="assets/advantages_bg.png" alt="Fresh Mango Detail" class="adv-floating-img">
+                </div>
+                <div class="container">
+                    <div class="advantages-grid">
+                        <div class="adv-card">
+                            <div class="adv-icon">100%</div>
+                            <h4>Real Fruit</h4>
+                            <p>No water. No filler. Just fruit.</p>
+                        </div>
+                        <div class="adv-card">
+                            <div class="adv-icon">Ø</div>
+                            <h4>No Added Sugar</h4>
+                            <p>Nature's sweetness is enough.</p>
+                        </div>
+                        <div class="adv-card">
+                            <div class="adv-icon">✓</div>
+                            <h4>No Preservatives</h4>
+                            <p>Freshness requires no chemicals.</p>
+                        </div>
+                        <div class="adv-card highlight">
+                            <div class="adv-icon">❄</div>
+                            <h4>Cold-Pressed Fresh</h4>
+                            <p>High Pressure Processed (HPP) for safety.</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- SECTION 5: PRICING -->
+            <section id="pricing" class="full-screen">
+                <div class="container">
+                    <h2 class="section-title">Investment in Health</h2>
+                    <div class="pricing-grid">
+                        <div class="price-card">
+                            <h3>Classic Bottle</h3>
+                            <div class="price">₹99</div>
+                            <p>Single experience</p>
+                            <button class="btn">Order Now</button>
+                        </div>
+                        <div class="price-card featured">
+                            <div class="badge">Most Popular</div>
+                            <h3>Monthly Pack</h3>
+                            <div class="price">₹999</div>
+                            <p>30 days of vitality</p>
+                            <button class="btn primary">Subscribe</button>
+                        </div>
+                        <div class="price-card">
+                            <h3>Family Pack</h3>
+                            <div class="price">₹349</div>
+                            <p>4 bottles for the home</p>
+                            <button class="btn">Order Now</button>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- SECTION 6: SUSTAINABILITY -->
+            <section id="sustainability" class="full-screen">
+                <div class="reveal-container">
+                    <div class="reveal-image">
+                        <!-- Placeholder for sustainable photo -->
+                        <div class="earth-tones-bg"></div>
+                    </div>
+                    <div class="reveal-content">
+                        <h2>Good for You. Better for the Planet.</h2>
+                        <p>Our glass is 100% recycled and infinitely recyclable.</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- SECTION 7: FAQs -->
+            <section id="faq" class="full-screen">
+                <div class="container-small">
+                    <h2 class="section-title">Common Questions</h2>
+                    <div class="accordion">
+                        <div class="accordion-item">
+                            <div class="accordion-header">Is this juice 100% natural? <span class="icon">+</span></div>
+                            <div class="accordion-content">
+                                <p>Absolutely. No concentrates, no additives. Just pure, cold-pressed mangoes.</p>
+                            </div>
+                        </div>
+                        <div class="accordion-item">
+                            <div class="accordion-header">How long does it stay fresh? <span class="icon">+</span></div>
+                            <div class="accordion-content">
+                                <p>Since we use no preservatives, we recommend consuming within 3 days of opening.</p>
+                            </div>
+                        </div>
+                        <div class="accordion-item">
+                            <div class="accordion-header">How is it stored? <span class="icon">+</span></div>
+                            <div class="accordion-content">
+                                <p>Keep refrigerated at all times to maintain the fresh flavor and nutrients.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- SECTION 8: FINAL CTA -->
+            <section id="cta" class="full-screen">
+                <div class="cta-inner">
+                    <h2 class="final-text">Taste Real Mango.</h2>
+                    <div class="magnetic-wrap">
+                        <button class="btn large magnetic">Get Your Bottle</button>
+                    </div>
+                </div>
+            </section>
+
+            <footer class="footer">
+                <div class="footer-bottom">
+                    <p>&copy; 2026 Pure Mango. Directed by Deepmind.</p>
+                </div>
+            </footer>
+        </div>
+    </main>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>
