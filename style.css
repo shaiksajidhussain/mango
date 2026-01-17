@@ -207,7 +207,7 @@ h2 {
 
 /* Section 3: Process */
 #process {
-
+    overflow: hidden;
     background: #050505;
 }
 
